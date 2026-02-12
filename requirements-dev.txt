@@ -1,0 +1,13 @@
+-r requirements.txt
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.3
+pytest-cov==6.0.0
+
+# Linting & type checking
+ruff==0.9.4
+mypy==1.14.1
+
+# Development utilities
+ipython==8.31.0

@@ -1,0 +1,42 @@
+# Core framework
+llama-index-core==0.12.2
+llama-index-graph-stores-neo4j==0.3.2
+llama-index-llms-ollama==0.4.2
+llama-index-embeddings-ollama==0.4.1
+langgraph==0.3.5
+langchain-core==0.3.40
+
+# Parsing
+# NOTE: tree-sitter-languages 1.10.2 requires tree-sitter==0.21.x
+tree-sitter==0.21.3
+tree-sitter-languages==1.10.2
+
+# Vector store
+chromadb==0.6.3
+
+# Graph database
+neo4j==5.28.1
+
+# Embeddings (optional GraphCodeBERT upgrade)
+sentence-transformers==3.4.1
+
+# Keyword search
+rank-bm25==0.2.2
+
+# LLM client
+ollama==0.4.7
+
+# API + UI
+fastapi==0.115.8
+uvicorn[standard]==0.34.0
+chainlit==2.3.0
+pydantic==2.10.6
+pydantic-settings==2.7.1
+
+# Utilities
+rich==13.9.4
+python-dotenv==1.0.1
+httpx==0.28.1
+tenacity==9.0.0
+pathspec==0.12.1
+watchdog==6.0.0
